@@ -12,7 +12,3 @@ The data portal eloverblik.dk allows Danish electricity consumers to access thei
 - Click on the little man at the upper right side and choose "Datadeling"
 - "Opret Token" and copy it for the usage in the program code
 By the way, if you cannot see at least one "Målepunkt" (measurement point) in the overview, you need to add one first. For this, you need your measurementPoint Id and a web-accesscode. You might be able to find these on your electricity bill but I had to call to my grid company (netselskab) to get at least the code.
-
-
-## A few words about myself
-My name is Stephan Wöllner and I live in DK1 (i.e. in Jutland/Denmark ;-)). I am working as a Scrummaster having always my focus on improving my team(s) and myself in this interesting and fulfilling job. Combining my knowledge of the Danish Electricity system, with personal interests in gadgets, hardware and programming as well as contributing to #digitalization, #iot, #smarthome and #sustainability is fun!  
