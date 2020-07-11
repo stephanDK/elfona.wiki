@@ -1,4 +1,3 @@
-## About the project
 Just recently, Danish electricity consumers got the possibility to acces their own private consumption (and production) data via an API-call to the web-portal eloverblik.dk. This project aims to demonstrate how these data can be accessed and viewed in an easy and meaningful way. Currently the consumption for the day before is shown, together with the average consumption (pr. day) of the month before and of the year before. 
 
 As hardware, I decided to use an Arduino MKR WiFi 1010, which can go directly on a wifi-network without any additional shield. An ePaper display is what is used on e.g. eBook readers like the Kindle. It consumes only power when in use (on page changes), it does have a very high contrast and can easily be read even in sunlight. The Waveshare ePaper display can directly be coupled together with a 3.3V Arduino board.
